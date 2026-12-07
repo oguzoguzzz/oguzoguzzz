@@ -1,32 +1,56 @@
-<h1 align="center">Hi there 👋, I'm Oguz</h1>
-<h3 align="center">I'm a Student in Yıldız Technical University, Control and Automation Engineering!!</h3>
+<h1 align="center">Hi, I'm Oğuz Kaan Oğuz 👋</h1>
+<h3 align="center">Control & Automation Engineering Senior @ Yıldız Technical University | Game & Embedded Systems Developer</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=oguzoguzzz" alt="oguzoguzzz" /></a> </p>
-
-- 😻 I just do NFT for hobby. Check out **https://opensea.io/Oguzooo**
-
-- 🌱 I’m currently learning **everything.**
-
-- 🥅 2022 Goals: Learn more about **SQL, Java**
-
-- 📫 Discord : **maNga#6998**
-
-- ⚡ I love to draw , play guitar and basketball
-
-- 👀 I’m interested in **C++ and Java**
-
-- 📫 How to reach me **oguzkaan41487@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/oguzoguzo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oguzoguzo" height="30" width="40" /></a>
-<a href="https://instagram.com/oguz__kaan41/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oguz__kaan41/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/oguzhan746" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="oguzhan746" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/oguzoguzo" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:oguzkaan41487@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://play.google.com/store/apps/dev?id=OGZ" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://cplusplus.com/" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/51455974/221965322-9326602c-7a45-40dd-b6f0-8361befdc2af.svg" alt="C++" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img 
-src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oguzoguzzz&show_icons=true&locale=en" alt="oguzoguzzz" /></p>
+---
 
+### 👨‍💻 About Me
+I am a senior **Control and Automation Engineering** student at **Yıldız Technical University** and an indie developer building games, cross-platform mobile applications, and embedded hardware prototypes under **OGZ Studios**. My work bridges real-time software architecture, control systems modeling, and hardware-software integration.
 
+* 🎮 **Game Development:** Shipped **Shard Blast: Hidden Picture** (Flutter/Flame + Firebase) on Google Play; currently developing **Sushi Jam** (Unity 3D) and a server-authoritative **4X MMO-RTS** architecture using **Unity (C#), Skynet, Lua, and Sproto**.
+* ⚙️ **Embedded Systems & Control:** Experienced in microcontroller programming (**PIC18F45K22**, **ESP32**), sensor/BLE telemetry pipelines, and dynamic system modeling in **MATLAB/Simulink**.
+* 🚀 **Current Focus:** Seeking **Spring 2027 Long-Term Engineering / Game Development Internships** where I can contribute to production codebases, rapid prototyping, or embedded/automation R&D.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Game & Mobile Development**
+<p align="left">
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+
+**Embedded Systems, Control & Backend**
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/ESP32_%2F_PIC18F-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="Embedded" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
+</p>
+
+---
+
+### 📊 GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=oguzoguzzz&show_icons=true&theme=tokyonight&hide_border=true" alt="Oguz GitHub Stats" />
+</p>

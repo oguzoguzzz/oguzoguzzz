@@ -52,5 +52,8 @@ I am a senior **Control and Automation Engineering** student at **Yıldız Techn
 
 ### 📊 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=oguzoguzzz&show_icons=true&theme=tokyonight&hide_border=true" alt="Oguz GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=oguzoguzzzz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=oguzoguzzzz&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
